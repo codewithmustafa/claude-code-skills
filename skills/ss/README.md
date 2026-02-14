@@ -47,11 +47,11 @@ In any Claude Code session with an iOS Simulator running:
 /ss
 ```
 
-The screenshot is captured and displayed in the conversation. You can then ask Claude to analyze the UI, find bugs, compare with a design, etc.
+The screenshot is captured and attached to the conversation. You can then ask Claude to analyze the UI, find bugs, compare with a design, etc.
 
 ## How it works
 
 1. `/ss` triggers the skill
 2. A bash script runs `xcrun simctl io booted screenshot` to capture the screen
 3. The screenshot is saved to `/tmp/claude-screenshots/latest.png`
-4. Claude reads and displays the image in the conversation
+4. Claude reads the image and attaches it to the conversation

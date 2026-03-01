@@ -7,6 +7,7 @@ Capture a screenshot from the iOS Simulator and attach it to the conversation. T
 - macOS with Xcode installed
 - iOS Simulator running
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) CLI
+- [img skill](../img/README.md) installed (for terminal display)
 
 ## Installation
 
@@ -28,6 +29,7 @@ Open `~/.claude/settings.json` and merge these entries:
   "permissions": {
     "allow": [
       "Bash(bash ~/.claude/skills/ss/scripts/screenshot.sh)",
+      "Bash(bash ~/.claude/skills/img/scripts/show.sh *)",
       "Read(/tmp/claude-screenshots/*)"
     ],
     "additionalDirectories": [
@@ -54,4 +56,5 @@ The screenshot is captured and attached to the conversation. You can then ask Cl
 1. `/ss` triggers the skill
 2. A bash script runs `xcrun simctl io booted screenshot` to capture the screen
 3. The screenshot is saved to `/tmp/claude-screenshots/latest.png`
-4. Claude reads the image and attaches it to the conversation
+4. The screenshot is displayed in the terminal via the [img skill](../img/README.md) so you can see it
+5. Claude reads the image and attaches it to the conversation for analysis

@@ -7,6 +7,7 @@ A collection of custom skills for [Claude Code](https://docs.anthropic.com/en/do
 | Skill | Command | Description | Install |
 |-------|---------|-------------|---------|
 | [ss](skills/ss) | `/ss` | Capture a screenshot from iOS Simulator and attach it to the conversation | [Guide](skills/ss/README.md#installation) |
+| [img](skills/img) | `/img` | Display an image in the terminal using Chafa character art | [Guide](skills/img/README.md#installation) |
 
 ## Installation
 
